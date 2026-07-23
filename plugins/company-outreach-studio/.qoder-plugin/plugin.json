@@ -1,0 +1,11 @@
+{
+  "name": "company-outreach-studio",
+  "displayName": "Company Outreach Studio",
+  "version": "2.1.0",
+  "description": "Build evidence-backed hiring decks and two-pagers from reusable company intelligence and immutable role-case snapshots.",
+  "author": { "name": "Outreach Deck Workspace" },
+  "keywords": ["qoder-plugin", "company-research", "founder-office", "hiring-deck", "product-strategy", "two-pager"],
+  "category": "productivity",
+  "tags": ["skill"],
+  "skills": "./skills/"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Operator Plan"
+  short_description: "Turn a chosen opportunity into an execution plan"
+  default_prompt: "Use $design-operator-plan to design a credible operator plan for the selected opportunity."

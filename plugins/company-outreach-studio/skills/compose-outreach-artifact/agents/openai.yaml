@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compose Outreach Artifact"
+  short_description: "Create a deck or two-pager story spine"
+  default_prompt: "Use $compose-outreach-artifact to compose the approved outreach deck or two-pager."
