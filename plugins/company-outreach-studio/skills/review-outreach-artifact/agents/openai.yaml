@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Outreach Artifact"
+  short_description: "Verify evidence strategy and specificity"
+  default_prompt: "Use $review-outreach-artifact to review a company outreach artifact before delivery."

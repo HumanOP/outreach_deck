@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.plugin/schemas/company-snapshot.schema.json",
+  "title": "Company Intelligence Snapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "company",
+    "lanes",
+    "sources",
+    "revisions",
+    "evidence",
+    "claims",
+    "claim_evidence",
+    "freshness",
+    "verification",
+    "company_inputs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "company": {
+      "type": "object"
+    },
+    "lanes": {
+      "type": "array"
+    },
+    "sources": {
+      "type": "array"
+    },
+    "revisions": {
+      "type": "array"
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "claims": {
+      "type": "array"
+    },
+    "claim_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim_id",
+          "evidence_id"
+        ],
+        "properties": {
+          "claim_id": {
+            "type": "string"
+          },
+          "evidence_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "freshness": {
+      "type": "array"
+    },
+    "verification": {
+      "type": "array"
+    },
+    "company_inputs": {
+      "type": "array"
+    }
+  }
+}

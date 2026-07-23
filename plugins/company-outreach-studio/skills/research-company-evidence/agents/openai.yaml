@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Company Evidence"
+  short_description: "Build a cited company evidence base"
+  default_prompt: "Use $research-company-evidence to research a company and build a claim ledger."

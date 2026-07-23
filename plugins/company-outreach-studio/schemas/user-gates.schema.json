@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.plugin/schemas/user-gates.schema.json",
+  "title": "Company Outreach User Gates",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/opportunity_cards"
+    },
+    {
+      "$ref": "#/$defs/story_spine"
+    },
+    {
+      "$ref": "#/$defs/rendered_montage"
+    }
+  ],
+  "$defs": {
+    "opportunity_card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "opportunity_id",
+        "title",
+        "leverage_mechanism",
+        "evidence_strength",
+        "strongest_evidence",
+        "biggest_uncertainty"
+      ],
+      "properties": {
+        "opportunity_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "leverage_mechanism": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_strength": {
+          "enum": [
+            "strong",
+            "mixed",
+            "thin"
+          ]
+        },
+        "strongest_evidence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "biggest_uncertainty": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "opportunity_cards": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gate_type",
+        "case_id",
+        "cards",
+        "recommended_opportunity_id"
+      ],
+      "properties": {
+        "gate_type": {
+          "const": "opportunity_cards"
+        },
+        "case_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/opportunity_card"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "recommended_opportunity_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "story_spine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gate_type",
+        "case_id",
+        "format",
+        "titles",
+        "evidence_gaps"
+      ],
+      "properties": {
+        "gate_type": {
+          "const": "story_spine"
+        },
+        "case_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "format": {
+          "enum": [
+            "deck",
+            "two-pager"
+          ]
+        },
+        "titles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 2,
+          "maxItems": 15
+        },
+        "evidence_gaps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "rendered_montage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gate_type",
+        "case_id",
+        "artifact_path",
+        "montage_path",
+        "rendered_pages",
+        "blocking_findings"
+      ],
+      "properties": {
+        "gate_type": {
+          "const": "rendered_montage"
+        },
+        "case_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "montage_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rendered_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30
+        },
+        "blocking_findings": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

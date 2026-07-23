@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "strategy-application.schema.json",
+  "title": "Strategy Application",
+  "description": "A strategy application record for Company Outreach Studio.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "application_id",
+    "case_id",
+    "request_id",
+    "object_id",
+    "version_id",
+    "rank",
+    "confidence",
+    "disposition",
+    "rationale",
+    "statement_classification"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "strategy-application"
+    },
+    "application_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "request_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "object_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rank": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "disposition": {
+      "type": "string",
+      "enum": [
+        "used",
+        "rejected"
+      ]
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "statement_classification": {
+      "type": "string",
+      "enum": [
+        "supported_synthesis",
+        "inference",
+        "hypothesis"
+      ]
+    },
+    "applicability_assessment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contraindication_assessment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "relationship_assessment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "linked_opportunity_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "linked_plan_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
