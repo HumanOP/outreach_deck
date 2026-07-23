@@ -1,0 +1,33 @@
+{
+  "name": "company-outreach-studio",
+  "version": "2.1.0+codex.20260719185125",
+  "description": "Build evidence-backed hiring decks and two-pagers from reusable company intelligence and immutable role-case snapshots.",
+  "author": {
+    "name": "Outreach Deck Workspace"
+  },
+  "keywords": [
+    "company-research",
+    "founder-office",
+    "hiring-deck",
+    "product-strategy",
+    "two-pager"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Company Outreach Studio",
+    "shortDescription": "Build evidence-backed company decks and two-pagers",
+    "longDescription": "Maintain reusable company intelligence in one portable workspace, pin each role case to an immutable company snapshot, optionally consume evidence-backed Strategy Query files without accessing Strategy storage, and produce a cited deck or two-pager through three compact approval gates.",
+    "developerName": "Outreach Deck Workspace",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Write"
+    ],
+    "brandColor": "#315C4C",
+    "defaultPrompt": [
+      "Use $run-company-outreach-case for this company and target role.",
+      "Use $run-company-outreach-case to make a two-pager for this company and target role.",
+      "Review my outreach deck for weak evidence."
+    ]
+  }
+}

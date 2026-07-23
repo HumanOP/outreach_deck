@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run Company Outreach Case"
+  short_description: "Orchestrate an evidence-backed company outreach case"
+  default_prompt: "Use $run-company-outreach-case for this company and role, routing research and optional Strategy Query context automatically."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Synthesize Company Thesis"
+  short_description: "Turn evidence into a company-specific thesis"
+  default_prompt: "Use $synthesize-company-thesis to develop a defensible company thesis."

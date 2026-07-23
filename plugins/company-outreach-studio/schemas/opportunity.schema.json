@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "opportunity.schema.json",
+  "title": "Opportunity",
+  "description": "A complete opportunity record for Company Outreach Studio.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "opportunity_id",
+    "case_id",
+    "title",
+    "category",
+    "tension",
+    "leverage_mechanism",
+    "why_now",
+    "expected_impact",
+    "difficulty",
+    "founder_alignment",
+    "novelty",
+    "demonstrability",
+    "trade_off",
+    "evidence_strength",
+    "biggest_uncertainty",
+    "specificity_reasoning",
+    "nearest_alternative",
+    "kill_test_result",
+    "kill_test_rationale",
+    "disposition",
+    "evidence_ids"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "opportunity"
+    },
+    "opportunity_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "growth",
+        "retention",
+        "monetization",
+        "efficiency",
+        "positioning",
+        "product",
+        "operational",
+        "strategic"
+      ]
+    },
+    "tension": {
+      "type": "string",
+      "minLength": 1
+    },
+    "leverage_mechanism": {
+      "type": "string",
+      "minLength": 1
+    },
+    "why_now": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_impact": {
+      "type": "string",
+      "minLength": 1
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "very_high"
+      ]
+    },
+    "founder_alignment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "novelty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "demonstrability": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trade_off": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_strength": {
+      "type": "string",
+      "enum": [
+        "strong",
+        "mixed",
+        "thin"
+      ]
+    },
+    "biggest_uncertainty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "specificity_reasoning": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nearest_alternative": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kill_test_result": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kill_test_rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "disposition": {
+      "type": "string",
+      "enum": [
+        "candidate",
+        "rejected",
+        "finalist",
+        "selected"
+      ]
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "rejection_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "strongest_evidence_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

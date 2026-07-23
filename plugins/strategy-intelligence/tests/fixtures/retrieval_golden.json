@@ -1,0 +1,61 @@
+{
+  "query": "bottleneck throughput",
+  "expected_first": "ver_constraint",
+  "objects": [
+    {
+      "object_id": "obj_constraint",
+      "version_id": "ver_constraint",
+      "object_type": "framework",
+      "canonical_key": "constraint-first",
+      "aliases": ["theory-of-constraints", "bottleneck-first"],
+      "title": "Constraint first",
+      "principle": "Start with the bottleneck that limits total throughput.",
+      "mechanism": "Relieving the binding constraint increases system output.",
+      "applicability": "Use when a system has an observable limiting step.",
+      "contraindications": "Do not assume the constraint without observing flow.",
+      "evidence": "The bottleneck determines total throughput."
+    },
+    {
+      "object_id": "obj_activity",
+      "version_id": "ver_activity",
+      "object_type": "principle",
+      "canonical_key": "activity-is-not-throughput",
+      "aliases": ["busy-is-not-productive"],
+      "title": "Activity is not throughput",
+      "principle": "Local activity can increase without improving total output.",
+      "mechanism": "Work outside the bottleneck accumulates inventory.",
+      "applicability": "Use when teams optimize utilization in isolation.",
+      "contraindications": "Not a reason to ignore idle resources categorically.",
+      "evidence": "Busyness outside the constraint creates queues."
+    },
+    {
+      "object_id": "obj_growth",
+      "version_id": "ver_growth",
+      "object_type": "concept",
+      "canonical_key": "growth",
+      "aliases": ["scale"],
+      "title": "Growth",
+      "principle": "Sustainable growth compounds value.",
+      "mechanism": "Many mechanisms may contribute to growth.",
+      "applicability": "General business context.",
+      "contraindications": "Too broad to prescribe a specific intervention.",
+      "evidence": "Growth is context dependent."
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "rel_activity_qualifies_constraint",
+      "source_version_id": "ver_activity",
+      "target_version_id": "ver_constraint",
+      "relationship_type": "qualifies",
+      "confidence": 0.9
+    },
+    {
+      "relationship_id": "rel_constraint_related_growth",
+      "source_version_id": "ver_constraint",
+      "target_version_id": "ver_growth",
+      "relationship_type": "related_to",
+      "confidence": 0.5
+    }
+  ]
+}

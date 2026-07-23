@@ -1,0 +1,4 @@
+interface:
+  display_name: "Develop Strategic Opportunities"
+  short_description: "Generate and rank distinct opportunity wedges"
+  default_prompt: "Use $develop-strategic-opportunities to produce three company-specific directions from snapshot evidence and valid strategy context."

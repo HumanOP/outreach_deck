@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": {
+    "paths": [
+      "plugins/company-outreach-studio/skills",
+      "plugins/strategy-intelligence/skills"
+    ]
+  },
+  "references": {
+    "company-outreach-studio": {
+      "path": "plugins/company-outreach-studio",
+      "description": "Company Outreach Studio scripts, schemas, reference docs"
+    },
+    "strategy-intelligence": {
+      "path": "plugins/strategy-intelligence",
+      "description": "Strategy Intelligence scripts, schemas, architecture docs, ADRs"
+    },
+    "tests": {
+      "path": "tests",
+      "description": "Integration and plugin tests"
+    }
+  },
+  "plugin": [
+    "./plugins/company-outreach-studio/.opencode/plugin.ts",
+    "./plugins/strategy-intelligence/.opencode/plugin.ts"
+  ]
+}

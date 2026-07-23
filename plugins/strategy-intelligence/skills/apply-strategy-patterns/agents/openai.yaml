@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apply Strategy Patterns"
+  short_description: "Apply sourced patterns within their limits"
+  default_prompt: "Use $apply-strategy-patterns to adapt retrieved objects while preserving exact evidence, temporal scope, contradictions, and failure conditions."

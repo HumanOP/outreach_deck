@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract EPUB Hierarchy"
+  short_description: "Convert EPUB into canonical semantic HTML and local assets"
+  default_prompt: "Use $extract-epub-hierarchy to convert this EPUB into reading-order semantic HTML with verified local assets and no retained EPUB source links."

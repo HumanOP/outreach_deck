@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.plugin/schemas/workspace-marker.schema.json",
+  "title": "Company Outreach Workspace Marker",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "workspace_type",
+    "schema_version",
+    "database",
+    "companies_directory"
+  ],
+  "properties": {
+    "workspace_type": {
+      "const": "company-outreach-studio"
+    },
+    "schema_version": {
+      "const": 2
+    },
+    "database": {
+      "const": "company-workspace.sqlite3"
+    },
+    "companies_directory": {
+      "const": "companies"
+    }
+  }
+}

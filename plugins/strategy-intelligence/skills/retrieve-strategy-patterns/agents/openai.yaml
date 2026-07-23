@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retrieve Strategy Patterns"
+  short_description: "Retrieve traced, evidence-backed context"
+  default_prompt: "Use $retrieve-strategy-patterns to return object cards or a bounded graph path with exact local evidence and trace."
