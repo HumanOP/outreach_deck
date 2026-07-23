@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Strategy Library"
+  short_description: "Build a resumable, verifiable strategy library"
+  default_prompt: "Use $build-strategy-library to normalize these sources into semantic HTML, build validated objects, and verify complete coverage."

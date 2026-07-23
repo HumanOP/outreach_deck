@@ -1,0 +1,33 @@
+{
+  "name": "strategy-intelligence",
+  "version": "5.0.0+codex.20260719185125",
+  "description": "Build a rebuildable strategy library from canonical semantic HTML, exact evidence, versioned objects, bounded graph reasoning, and traced retrieval.",
+  "author": {
+    "name": "Outreach Strategy Tools"
+  },
+  "keywords": [
+    "strategy",
+    "research",
+    "evidence",
+    "knowledge-library",
+    "epub"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Strategy Intelligence",
+    "shortDescription": "Build a canonical sourced strategy library",
+    "longDescription": "Normalize supported sources into canonical semantic HTML and deterministic readable text, build evidence-backed strategy objects through validated proposals, retrieve them through Strategy Query and bounded registry-governed graph plans, and inspect exact local source fragments in the Evidence Graph.",
+    "developerName": "Outreach Strategy Tools",
+    "category": "Productivity",
+    "capabilities": [
+      "Local",
+      "Structured data",
+      "Visualization"
+    ],
+    "defaultPrompt": [
+      "Use $build-strategy-library to normalize and ingest these sources into a verified library.",
+      "Use $retrieve-strategy-patterns to find sourced objects or a bounded evidence-backed graph path.",
+      "Use $compare-strategy-lenses to compare dated thinker positions with exact local evidence."
+    ]
+  }
+}

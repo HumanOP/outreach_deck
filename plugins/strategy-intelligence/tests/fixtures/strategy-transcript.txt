@@ -1,0 +1,8 @@
+[00:00:05] Start with the bottleneck that limits the whole system.
+[00:00:12] Adding resources elsewhere creates activity without throughput.
+
+[00:01:10] Sequence the smallest reversible test before a broad rollout.
+[00:01:18] If feedback is delayed, shorten the test and reduce the number of variables.
+
+[00:02:30] This approach is unsafe when the bottleneck cannot be measured reliably.
+[00:02:40] In that case, invest first in observation rather than optimization.

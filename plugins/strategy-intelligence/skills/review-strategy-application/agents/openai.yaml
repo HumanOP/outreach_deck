@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Strategy Application"
+  short_description: "Check evidence, fit, and boundaries"
+  default_prompt: "Use $review-strategy-application to check evidence, graph derivations, temporal scope, overreach, blockers, and unknowns."

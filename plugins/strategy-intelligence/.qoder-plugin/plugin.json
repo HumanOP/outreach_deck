@@ -1,0 +1,23 @@
+{
+  "name": "strategy-intelligence",
+  "displayName": "Strategy Intelligence",
+  "version": "5.0.0",
+  "description": "Build a rebuildable strategy library from canonical semantic HTML, exact evidence, versioned objects, bounded graph reasoning, and traced retrieval.",
+  "author": {
+    "name": "Outreach Strategy Tools"
+  },
+  "keywords": [
+    "qoder-plugin",
+    "strategy",
+    "research",
+    "evidence",
+    "knowledge-library",
+    "epub",
+    "youtube-transcript"
+  ],
+  "category": "productivity",
+  "tags": [
+    "skill"
+  ],
+  "skills": "./skills/"
+}

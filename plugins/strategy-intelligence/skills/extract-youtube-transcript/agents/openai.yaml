@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract YouTube Transcript"
+  short_description: "Convert YouTube captions into one canonical semantic HTML file"
+  default_prompt: "Use $extract-youtube-transcript to convert this YouTube URL into one title-named, chapter-ordered semantic HTML transcript."

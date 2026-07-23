@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare Strategy Lenses"
+  short_description: "Compare sourced thinker evolution over time"
+  default_prompt: "Use $compare-strategy-lenses to compare dated thinker positions on canonical objects with exact local evidence."

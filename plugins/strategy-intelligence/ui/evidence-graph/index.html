@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <title>Strategy Evidence Graph</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#evidence-canvas">Skip to evidence canvas</a>
+    <main class="workspace" aria-label="Strategy Evidence Graph workspace">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">SI</span>
+          <div>
+            <h1>Evidence Graph</h1>
+            <span id="snapshot-label" class="subtle">Opening local library…</span>
+          </div>
+        </div>
+        <form id="command-form" class="command" role="search">
+          <label class="visually-hidden" for="command-input">
+            Search strategy knowledge or filter sources
+          </label>
+          <input
+            id="command-input"
+            name="query"
+            type="search"
+            autocomplete="off"
+            placeholder="Ask a strategy question or filter this view"
+          >
+          <button type="submit">Explore</button>
+        </form>
+        <div class="history-controls" aria-label="Focus history">
+          <button id="history-back" type="button" aria-label="Previous focus">←</button>
+          <button id="history-forward" type="button" aria-label="Next focus">→</button>
+          <button id="library-home" type="button">Library</button>
+        </div>
+      </header>
+
+      <nav id="breadcrumbs" class="breadcrumbs" aria-label="Evidence focus"></nav>
+
+      <nav id="source-modes" class="source-modes" aria-label="Source view mode" hidden>
+        <button type="button" class="mode-tab" data-view="overview" aria-pressed="true">Overview</button>
+        <button type="button" class="mode-tab" data-view="concepts" aria-pressed="false">Concepts</button>
+        <button type="button" class="mode-tab" data-view="structure" aria-pressed="false">Structure</button>
+        <button type="button" class="mode-tab" data-view="evidence" aria-pressed="false">Evidence</button>
+      </nav>
+
+      <section class="summary-strip" aria-label="Current focus summary">
+        <div>
+          <span class="eyebrow" id="focus-kind">Library</span>
+          <h2 id="focus-title">Strategy library</h2>
+        </div>
+        <div id="metric-chips" class="metric-chips" aria-live="polite"></div>
+      </section>
+
+      <div class="main-grid">
+        <section
+          id="evidence-canvas"
+          class="canvas"
+          tabindex="-1"
+          aria-label="Interactive visual evidence canvas"
+          aria-busy="true"
+        >
+          <div id="canvas-status" class="canvas-status" role="status">
+            Loading visual evidence…
+          </div>
+          <div id="canvas-content" class="canvas-content"></div>
+        </section>
+
+        <aside
+          id="inspector"
+          class="inspector"
+          aria-label="Evidence inspector"
+          aria-live="polite"
+        >
+          <div class="inspector-empty">
+            <span class="inspector-icon" aria-hidden="true">◎</span>
+            <h2>Select visual evidence</h2>
+            <span>Details and exact excerpts appear here on demand.</span>
+          </div>
+        </aside>
+      </div>
+
+      <section id="status-rail" class="status-rail" aria-label="Status and time rail">
+        <div class="rail-label">Status</div>
+        <div id="rail-content" class="rail-content"></div>
+      </section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
